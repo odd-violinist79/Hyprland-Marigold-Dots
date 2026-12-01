@@ -52,6 +52,7 @@ local menu = "rofi -show drun"
 hl.on("hyprland.start", function()
     hl.exec_cmd("waybar")
     hl.exec_cmd("swaync")
+    hl.exec_cmd("swayosd-server")
     hl.exec_cmd("waypaper --restore")
 end)
 
@@ -378,4 +379,3 @@ hl.bind("SUPER + F", hl.dsp.window.fullscreen(0))
 hl.bind("Print", hl.dsp.exec_cmd('grim - | tee ~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png | wl-copy'))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd('grim -g "$(slurp)" - | tee ~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png | wl-copy'))
 
-hl.exec_once("swayosd-server")
