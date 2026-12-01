@@ -1,0 +1,42 @@
+{
+    "layer": "top",
+    "position": "top",
+    "margin-top": 8,
+    "margin-left": 12,
+    "margin-right": 12,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["hyprland/window"],
+    "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "clock", "custom/notification"],
+    "hyprland/workspaces": {
+        "format": "{id}"
+    },
+    "hyprland/window": {
+        "max-length": 40
+    },
+    "pulseaudio": {
+        "format": "  {volume}%",
+        "format-muted": "  Muted",
+        "on-click": "pavucontrol"
+    },
+    "network": {
+        "format-wifi": "  {essid}",
+        "format-disconnected": "    Offline"
+    },
+    "cpu": {
+        "format": "  {usage}%"
+    },
+    "memory": {
+        "format": "  {percentage}%"
+    },
+    "battery": {
+        "format": "{icon}  {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "format": "  {:%H:%M}"
+    },
+    "custom/notification": {
+        "format": "",
+        "on-click": "swaync-client -t -sw"
+    }
+}

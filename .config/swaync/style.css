@@ -1,0 +1,96 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 13px;
+}
+
+.control-center {
+  background: rgba(28, 25, 24, 0.90);
+  border: 2px solid #d9a05b;
+  border-radius: 10px;
+  color: #ede4d8;
+  padding: 12px;
+}
+
+.control-center .notification-row:focus,
+.control-center .notification-row:hover {
+  background: transparent;
+}
+
+.notification {
+  background: rgba(41, 36, 34, 0.92);
+  border: 1px solid #b86b58;
+  border-radius: 8px;
+  margin: 6px 0;
+  padding: 8px;
+  color: #ede4d8;
+}
+
+.notification-content {
+  background: transparent;
+  padding: 4px;
+}
+
+.summary {
+  color: #d9a05b;
+  font-weight: bold;
+}
+
+.time {
+  color: #9c9188;
+  font-size: 11px;
+}
+
+.body {
+  color: #ede4d8;
+}
+
+.close-button {
+  background: #473e3a;
+  color: #ede4d8;
+  border-radius: 6px;
+}
+
+.close-button:hover {
+  background: #b86b58;
+  color: #1c1918;
+}
+
+.widget-title {
+  color: #d9a05b;
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.widget-title > button {
+  background: #292422;
+  color: #ede4d8;
+  border: 1px solid #473e3a;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.widget-title > button:hover {
+  background: #b86b58;
+  color: #1c1918;
+}
+
+.widget-dnd {
+  color: #ede4d8;
+  margin: 6px 0;
+}
+
+.widget-dnd > switch {
+  background: #292422;
+  border: 1px solid #473e3a;
+  border-radius: 12px;
+}
+
+.widget-dnd > switch:checked {
+  background: #d9a05b;
+}
+
+.widget-dnd > switch slider {
+  background: #ede4d8;
+  border-radius: 50%;
+}

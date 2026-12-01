@@ -1,0 +1,91 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    display-drun: "Apps";
+    display-run: "Run";
+    display-window: "Windows";
+    drun-display-format: "{name}";
+}
+
+* {
+    bg:          #1c1918e6;
+    bg-alt:      #292422;
+    fg:          #ede4d8;
+    fg-muted:    #9c9188;
+    accent:      #d9a05b;
+    terracotta:  #b86b58;
+    border-col:  #473e3a;
+
+    background-color: transparent;
+    text-color:       @fg;
+    font:             "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    width:            520px;
+    background-color: @bg;
+    border:           2px;
+    border-color:     @accent;
+    border-radius:    10px;
+    padding:          18px;
+}
+
+mainbox {
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border:           1px;
+    border-color:     @border-col;
+    border-radius:    8px;
+    padding:          10px 14px;
+    spacing:          10px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+    font:       "JetBrainsMono Nerd Font Bold 11";
+}
+
+entry {
+    text-color: #ede4d8;
+    placeholder:       "Search...";
+    placeholder-color: @fg-muted;
+}
+
+listview {
+    lines:        7;
+    columns:      1;
+    fixed-height: true;
+    spacing:      6px;
+    scrollbar:    false;
+}
+
+element {
+    padding:       8px 12px;
+    border-radius: 6px;
+    spacing:       10px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+element selected.normal {
+    background-color: @bg-alt;
+    border:           1px;
+    border-color:     @terracotta;
+    text-color:       @accent;
+}
+
+element-icon {
+    size: 22px;
+}
+
+element-text {
+    vertical-align: 0.5;
+    text-color:     inherit;
+}

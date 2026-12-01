@@ -1,0 +1,35 @@
+* {
+    font-family: "Iosevka Nerd Font", monospace;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#workspaces, #window, #pulseaudio, #network, #cpu, #memory, #battery, #clock, #custom-notification {
+    background-color: #1c1918;
+    color: #ede4d8;
+    border: 1px solid #473e3a;
+    border-radius: 6px;
+    padding: 4px 10px;
+    margin: 0 3px;
+}
+
+#workspaces button {
+    color: #d9a05b;
+    padding: 0 6px;
+}
+
+#workspaces button.active {
+    color: #c27865;
+}
+
+#battery.warning {
+    color: #d9a05b;
+}
+
+#battery.critical {
+    color: #d9a05b;
+}
